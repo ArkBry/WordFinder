@@ -15,6 +15,12 @@ namespace WordFinder.UI.WinForms
         public ViewEmpty()
         {
             InitializeComponent();
+
+            this.Padding = new Padding(50);
+
+            picLogoBackground.Dock = DockStyle.Fill;
+            picLogoBackground.SizeMode = PictureBoxSizeMode.Zoom;
         }
+
     }
 }

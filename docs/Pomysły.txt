@@ -1,0 +1,41 @@
+Ustawienia:
+	- wybór biblioteki domyœlnej
+	- dodawanie nowych jêzyków/bibliotek
+	- przypisywanie bibliotek do jêzyków
+	- tryb ciemny/jasny
+	- wybór lokalizacji plików ???
+	- backup plików
+
+S³ownik:
+	- obszerna baza s³ów
+	- Osobna baza z domyœlnymi s³ownikami (nieedytowalnymi)
+	- wyszukiwanie s³ów
+	- definicje i synonimy
+	- dodawanie / usuwanie wyrazów
+	- sortowanie wyników (alfabetycznie, po d³ugoœci)
+	- punkty Scrable?
+
+Wyszukiwanie:
+	- zawiera litery
+	- jocker (blank w Scrable) w zawiera litery
+	- opcjonalne litery
+	- nie zawiera liter
+	- ile liter
+	- minimum liter
+	- maximum liter
+	- okreœlone litery na okreœlonych pozycjach
+	- czy ma uwzglêdniaæ odmiany fleksyjne
+	- generator s³ów dla wskazanych liter
+	- historia wyszukiwania
+	- podœwietlanie liter
+
+Export wyników
+Statystyki
+
+------------------------
+Warstwy:
+	- prezentacji: (UI) specyficzne dla danej platformy // Interfejs i sterowanie interfejsem
+	- logiki biznesowej: (BL) kod wspó³dzielony miêdzy platformami, zawiera logikê steruj¹c¹, secenariusze dzia³ania, use-case'y // filtrowanie
+	- danych: (Domain) zarz¹dzanie danymi i przechowywanie	// encja Dictionary
+	- infrastruktury (Infrastructure) dostêp do plików, baz danych, us³ug zewnêtrznych // export do plików xml
+
