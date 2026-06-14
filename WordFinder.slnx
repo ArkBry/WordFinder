@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/assets/" />
+  <Folder Name="/assets/dict/" />
+  <Folder Name="/assets/img/" />
+  <Folder Name="/docs/" />
+  <Folder Name="/src/">
+    <Project Path="src/WordFinder.Application/WordFinder.Application.csproj" Id="a4741203-080f-415e-bfef-2930ad6550a1" />
+    <Project Path="src/WordFinder.UI.WinForms/WordFinder.UI.WinForms.csproj" Id="7467576b-4f81-4f40-a674-a69df884e10d" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
